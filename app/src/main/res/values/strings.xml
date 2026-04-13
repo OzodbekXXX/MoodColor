@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MoodColor</string>
+    <string name="start">Boshlash</string>
+    <string name="history">Tarix</string>
+    <string name="profile">Profil</string>
+    <string name="finish">Tugatish</string>
+    <string name="analyze">Tahlil qilish</string>
+    <string name="share">Baham ko\'rish</string>
+    <string name="loading">Yuklanmoqda...</string>
+    <string name="select_color">Rang tanlang</string>
+    <string name="select_part">Qism tanlang</string>
+    <string name="result_title">Sizning kayfiyatingiz</string>
+</resources>
